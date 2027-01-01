@@ -1,5 +1,23 @@
 [
   {
+    "name": "UniQAIDAR_MashHad-ExtraBold",
+    "file": "UniQAIDAR_MashHad-ExtraBold",
+    "path": "UniQaidarFonts/UniQAIDAR_MashHad-ExtraBold.ttf",
+    "category": [
+      "Nwe",
+      "All",
+      "Kanal",
+      "Hawal",
+      "Media"
+    ],
+    "preview": "فۆنتی کەناڵی مەشهەدی ئیماراتی",
+    "paragraph": "فۆنتی کەناڵی مەشهەد (UniQAIDAR_MashHad) یەکێکە لە فۆنتەکانی یونی قەیدار. ئەم فۆنتە بە شێوە ئەندازەییەکانی، نەرمونیانیی چەماوەکان، ڕوونیی پیتەکان و هاوسەنگیی ڕەگەزەکانی دیزاینەکەی، سیمایەکی مۆدێرن و پیشەیی بە نووسین دەبەخشێت. گرنگییەکی تایبەت بە وردەکاریی پیت و ژمارە کوردییەکان و پاراستنی یەکگرتوویی دیزاینەکە لە هەموو ئەستوورییەکاندا دراوە. مەشهەد بە ١٠ ئەستووریی جیاواز، لە زۆر باریکەوە تا ئەستوورترین، دەرفەتی بەکارهێنانی فراوان بۆ دیزاینەران دەڕەخسێنێت و بە تایبەتی گونجاوە بۆ سەردێڕی هەواڵ، گرافیکی تەلەفزیۆنی، ڕیکلام، پۆستەر و دیزاینی ناوەڕۆکی دیجیتاڵی.",
+    "lineHeight": 1.8,
+    "dateAdded": "2027-01-01",
+    "size": "204 KB",
+    "adminAddedAt": "2027-01-01T18:43:59.121Z"
+  },
+  {
     "name": "UniQAIDAR_MashHad-Bold",
     "file": "UniQAIDAR_MashHad-Bold",
     "path": "UniQaidarFonts/UniQAIDAR_MashHad-Bold.ttf",
